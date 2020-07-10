@@ -13,10 +13,11 @@ Parte 3 - [Identidade Visual parte 3: Elaborando o Conteúdo de um Manual de Mar
 
 Projeto Final - [Identidade Visual parte 4: Criando um manual de marca no InDesign](https://cursos.alura.com.br/course/identidade-visual-parte-4-criando-um-manual-de-marca-no-indesign)
 
-## Assunto relacionado no curso
+## Assunto relacionado citados nos cursos
 
 Protopersonas do Bytebank
 
-Aula 1 - [https://cursos.alura.com.br/course/identidade-visual-parte-1-do-briefing-ate-um-logo-no-illustrator](https://cursos.alura.com.br/course/identidade-visual-parte-1-do-briefing-ate-um-logo-no-illustrator)
+Aula 1 - [Identidade Visual parte 1: Do Briefing a um logo em vetor no Illustrator
+8,8](https://cursos.alura.com.br/course/identidade-visual-parte-1-do-briefing-ate-um-logo-no-illustrator)
 
 
