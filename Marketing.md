@@ -1,11 +1,13 @@
 # Blog corporativo
 
-Curso
+## Cursos
 [Blog do seu Negócio parte 1: Estratégias de geração de lead e entrega de valor](https://cursos.alura.com.br/course/blog-corporativo-gerando-leads-e-valor)
 
-## Assuntos relacionados encontrados no curso
+[Blog do seu Negócio parte 2: Métricas de Growth Marketing](https://cursos.alura.com.br/course/blog-corporativo-parte-2-metricas-growth-marketing/)
 
-Template para administração do conteúdo do blog, com persona e jornada de compra - Curso [Blog do seu Negócio parte 2: Métricas de Growth Marketing](https://cursos.alura.com.br/course/blog-corporativo-parte-2-metricas-growth-marketing/task/33621)
+## Assuntos relacionados 
+
+[Template para administração do conteúdo do blog, com persona e jornada de compra](https://cursos.alura.com.br/course/blog-corporativo-parte-2-metricas-growth-marketing/task/33621)
 
 # E-mail marketing
 
