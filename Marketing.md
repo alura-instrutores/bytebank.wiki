@@ -11,6 +11,7 @@ Template para administração do conteúdo do blog, com persona e jornada de com
 
 ## Cursos
 Parte 1 - [Email Marketing Responsivo parte 1: sua newsletter adaptável](https://cursos.alura.com.br/course/email-marketing-responsivo-parte-1)
+
 Parte final - [Email Marketing Responsivo parte 2: testando suas newsletters](https://cursos.alura.com.br/course/email-marketing-responsivo-parte-2)
 
 # Redes Sociais
